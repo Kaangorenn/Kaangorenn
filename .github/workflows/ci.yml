@@ -1,6 +1,6 @@
 # The merge gate: the ruleset on the default branch requires the job named "ci". Keep that name.
 # It runs on pull requests only. The ruleset also requires a branch to be up to date before merging,
-# so what was tested is what lands on the default branch and a second run there would only cost minutes.
+# so what was tested is exactly what lands on the default branch. A second run there would only cost minutes.
 name: ci
 
 on:
